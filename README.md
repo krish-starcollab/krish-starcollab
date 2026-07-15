@@ -94,17 +94,6 @@ I am a passionate Computer Science student who loves building tech that connects
 
 ---
 
-### 📊 GitHub Activity
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=krish-starcollab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Krishna's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krish-starcollab&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krish-starcollab&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="97%" />
-</div>
-
----
 
 
