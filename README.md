@@ -10,21 +10,19 @@
   <p><em>Chennai, India</em></p>
 
   <p>
-    <a href="https://linkedin.com/in/krishnapv"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+   
     <a href="mailto:krishna2410425@ssn.edu.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 </div>
 
 ---
 
-### 💫 About Me
+###  About Me
 
-I am a passionate Computer Science student who loves building tech that connects the physical and digital worlds. My interest spans **Backend Development (Microservices)**, **Deep Learning / Computer Vision**, and **IoT Systems**.
+I am a passionate Computer Science student who loves building tech that connects the physical and digital worlds. 
 
-- 🎓 **Education**: B.E. CSE at SSN College of Engineering (2024 - 2028) | CGPA: **8.3/10**
-- 🛡️ **Current Focus**: Co-developing **Cheat Shield**—an IoT-based security surveillance project funded by SSN (IFSP).
-- 🏆 **Hackathons**: Participated in the *WWT All-India Women-Only Hackathon*.
-- ✍️ **Leadership**: Editorial Member at *Lakshya* (Entrepreneurship Club) and 3-year NSS Volunteer.
+- 🎓 **Education**: B.E. CSE at SSN College of Engineering (2024 - 2028) | 
+
 
 ---
 
@@ -67,13 +65,7 @@ I am a passionate Computer Science student who loves building tech that connects
 
 ---
 
-### 📂 Highlighted Projects
-
-#### 📡 [Cheat Shield — Smart Gadget Detector for Exam Halls](https://github.com/krish-starcollab/cheat-shield) | `ESP32` `Arduino` `IoT`
-> **SSN College of Engineering Internally Funded Student Project (IFSP)**
-> - Co-developing an IoT surveillance system to detect hidden electronics (smartphones, smartwatches, earbuds) in exam environments.
-> - Passive scanning of WiFi probe requests and Bluetooth Low Energy (BLE) advertisements.
-> - Built on a multi-node ESP32 system with localized alert triggers (LCD, buzzers, LEDs).
+###  Highlighted Projects
 
 #### 🔬 [Automated Poultry Disease Detection](https://github.com/krish-starcollab/poultry-disease-detection) | `Python` `TensorFlow` `Keras` `Scikit-learn`
 > - Fine-tuned CNN-based transfer learning models (MobileNetV2, EfficientNetB3) on ~8,000 labeled images to detect 3 major poultry diseases.
@@ -92,7 +84,7 @@ I am a passionate Computer Science student who loves building tech that connects
 
 ---
 
-### 📜 Certifications & Achievements
+### Certifications & Achievements
 
 - ☁️ **Generative AI in Azure** — *CloudThat* in association with Microsoft, SSN, and NASSCOM
 - 🤖 **TIER Workshop on Agentic AI** — *IEEE Madras Section*
@@ -115,6 +107,4 @@ I am a passionate Computer Science student who loves building tech that connects
 
 ---
 
-<div align="center">
-  <sub>Designed with ❤️ by Antigravity</sub>
-</div>
+
