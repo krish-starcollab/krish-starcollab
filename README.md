@@ -86,11 +86,11 @@ I am a passionate Computer Science student who loves building tech that connects
 
 ### Certifications & Achievements
 
-- ☁️ **Generative AI in Azure** — *CloudThat* in association with Microsoft, SSN, and NASSCOM
-- 🤖 **TIER Workshop on Agentic AI** — *IEEE Madras Section*
-- 🕶️ **NPTEL: Foundation for Virtual and Augmented Reality Systems** *(Elite + Silver)*
-- 🏭 **NPTEL: Introduction to Industry 4.0 & Industrial Internet of Things** *(Elite + Silver)*
-- 🏆 **GenAI Learnathon** — *SAWIT.AI by GUVI*
+-  **Generative AI in Azure** — *CloudThat* in association with Microsoft, SSN, and NASSCOM
+-  **TIER Workshop on Agentic AI** — *IEEE Madras Section*
+-  **NPTEL: Foundation for Virtual and Augmented Reality Systems** *(Elite + Silver)*
+-  **NPTEL: Introduction to Industry 4.0 & Industrial Internet of Things** *(Elite + Silver)*
+-  **GenAI Learnathon** — *SAWIT.AI by GUVI*
 
 ---
 
