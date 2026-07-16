@@ -82,6 +82,21 @@ I am a passionate Computer Science student who loves building tech that connects
 > - Designed priority scheduling algorithms (Emergency ➡️ International ➡️ Domestic) incorporating buffer time constraint checks.
 > - Created an interactive live flight schedule dashboard using the Raylib GUI framework.
 
+#### ⚡ [Smart Device Energy Planner](https://github.com/krish-starcollab/smart-device-energy-planner) | `Python` `Streamlit` `Plotly` `Graphviz`
+> - Developed an AI classical planning system for optimal device charging scheduling under probabilistic uncertainty.
+> - Implemented forward state-space search with expected utility calculation incorporating device priority, deficiency cost, and action-switching penalty.
+> - Visualised state-space search trees, battery evolution timelines, and Gantt charts via an interactive Streamlit dashboard.
+
+#### 🛣️ [Graph Algorithm Performance Analyzer](https://github.com/krish-starcollab/graph-algorithm-visualizer) | `Python` `Streamlit` `Plotly`
+> - Built an interactive benchmarking tool comparing Dijkstra (Array), Dijkstra (Min-Heap), and Floyd-Warshall on randomly generated weighted graphs.
+> - Demonstrated empirical performance differences across graph sizes (10 to 1200 vertices) with logarithmic-scale visualizations.
+> - Implemented both custom single-test and automated scalability benchmark modes.
+
+#### 🗄️ [Blog Platform with MongoDB](https://github.com/krish-starcollab/blog-platform-mongodb) | `Python` `Streamlit` `MongoDB` `PyMongo`
+> - Developed a full-stack blogging platform with session-based authentication, user registration, and complete CRUD operations on posts.
+> - Designed a two-collection NoSQL schema (Users, Posts) with document-level timestamping and author attribution.
+> - Applied custom CSS for a modern card-based UI layout within the Streamlit framework.
+
 ---
 
 ### Certifications & Achievements
